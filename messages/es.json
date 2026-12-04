@@ -4,6 +4,7 @@
     "description": "Productos de gestión con IA para que dueños de bares y restaurantes reduzcan costos y organicen sus KPIs."
   },
   "header": {
+    "bpo": "BPO Financiero",
     "inicio": "Inicio",
     "metodo": "Método",
     "produtos": "Soluciones",
@@ -660,5 +661,60 @@
     "texto": "Las herramientas de OPRtec se implementan junto con nuestra consultoría, de acuerdo con la realidad de tu negocio. Habla con un consultor para armar la solución adecuada para ti.",
     "whatsapp": "Hablar con un consultor",
     "avaliacao": "Hacer el diagnóstico gratuito"
+  },
+  "bpo": {
+    "metaTitle": "BPO Financiero",
+    "metaDescricao": "Las finanzas de tu negocio de alimentación a cargo de OPRtec, desde R$ 500 al mes.",
+    "badge": "BPO Financiero",
+    "titulo": "Tus finanzas en orden, tú enfocado en el negocio",
+    "subtitulo": "OPRtec asume la rutina financiera de tu negocio de alimentación, con atención directa de quien hace el trabajo.",
+    "aPartir": "Desde",
+    "porMes": "al mes",
+    "notaPreco": "El valor final depende del volumen y la complejidad de la operación.",
+    "cta": "Solicitar propuesta",
+    "inclusoTitulo": "Qué está incluido",
+    "comoTitulo": "Cómo funciona",
+    "formTitulo": "Pide tu propuesta",
+    "formTexto": "Cuéntanos cómo están hoy tus finanzas. Respondemos por WhatsApp.",
+    "itens": [
+      {
+        "titulo": "Cuentas por pagar",
+        "texto": "Vencimientos organizados y pagos programados."
+      },
+      {
+        "titulo": "Cuentas por cobrar",
+        "texto": "Seguimiento de cobros y pendientes."
+      },
+      {
+        "titulo": "Conciliación",
+        "texto": "Revisión de ventas, tarjetas y extracto bancario."
+      },
+      {
+        "titulo": "Facturas",
+        "texto": "Organización y control de las facturas del negocio."
+      },
+      {
+        "titulo": "Flujo de caja",
+        "texto": "Saldos y previsión de entradas y salidas."
+      },
+      {
+        "titulo": "Estado de resultados e informes",
+        "texto": "Resultado del mes, costo de ventas y gastos explicados con claridad."
+      }
+    ],
+    "passos": [
+      {
+        "titulo": "Diagnóstico",
+        "texto": "Conocemos tu operación y cómo funcionan hoy las finanzas."
+      },
+      {
+        "titulo": "Organización",
+        "texto": "Estructuramos cuentas, categorías y rutinas."
+      },
+      {
+        "titulo": "Ejecución",
+        "texto": "Cuidamos el día a día y presentamos los resultados."
+      }
+    ]
   }
 }

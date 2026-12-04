@@ -21,6 +21,7 @@ export default function Header() {
     { href: "/", label: t("inicio") },
     { href: "/#metodo", label: t("metodo") },
     { href: "/produtos", label: t("produtos") },
+    { href: "/bpo-financeiro", label: t("bpo") },
     { href: "/sobre", label: t("sobre") },
     { href: "/cases", label: t("cases") },
   ];
@@ -39,7 +40,7 @@ export default function Header() {
           />
         </Link>
 
-        <div className="hidden items-center gap-6 lg:flex xl:gap-8">
+        <div className="hidden items-center gap-6 xl:flex xl:gap-8">
           <nav className="flex gap-6 xl:gap-8">
             {links.map((link) => (
               <Link
@@ -62,7 +63,7 @@ export default function Header() {
           </Link>
         </div>
 
-        <div className="flex items-center gap-3 lg:hidden">
+        <div className="flex items-center gap-3 xl:hidden">
           <Suspense fallback={<LanguageSwitcherFallback />}>
             <LanguageSwitcher />
           </Suspense>
@@ -78,7 +79,7 @@ export default function Header() {
       </div>
 
       {open && (
-        <nav className="flex flex-col gap-1 border-t border-slate-200 px-6 py-4 lg:hidden">
+        <nav className="flex flex-col gap-1 border-t border-slate-200 px-6 py-4 xl:hidden">
           {links.map((link) => (
             <Link
               key={link.href}

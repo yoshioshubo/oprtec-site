@@ -4,6 +4,7 @@
     "description": "AI-powered management products that help bar and restaurant owners cut costs and organize their KPIs."
   },
   "header": {
+    "bpo": "Financial BPO",
     "inicio": "Home",
     "metodo": "Method",
     "produtos": "Solutions",
@@ -660,5 +661,60 @@
     "texto": "OPRtec tools are implemented together with our consulting, tailored to how your business works. Talk to a consultant to put together the right solution for you.",
     "whatsapp": "Talk to a consultant",
     "avaliacao": "Take the free assessment"
+  },
+  "bpo": {
+    "metaTitle": "Financial BPO",
+    "metaDescricao": "Your food business finances handled by OPRtec, from R$ 500 per month.",
+    "badge": "Financial BPO",
+    "titulo": "Your finances in order, you focused on the business",
+    "subtitulo": "OPRtec takes over the financial routine of your food business, with direct contact with who does the work.",
+    "aPartir": "Starting at",
+    "porMes": "per month",
+    "notaPreco": "The final price depends on the volume and complexity of the operation.",
+    "cta": "Request a proposal",
+    "inclusoTitulo": "What is included",
+    "comoTitulo": "How it works",
+    "formTitulo": "Request your proposal",
+    "formTexto": "Tell us how your finances are today. We will reply on WhatsApp.",
+    "itens": [
+      {
+        "titulo": "Accounts payable",
+        "texto": "Due dates organized and payments scheduled."
+      },
+      {
+        "titulo": "Accounts receivable",
+        "texto": "Tracking of incoming payments and pending items."
+      },
+      {
+        "titulo": "Reconciliation",
+        "texto": "Checking sales, cards and bank statements."
+      },
+      {
+        "titulo": "Invoices",
+        "texto": "Organization and control of your business invoices."
+      },
+      {
+        "titulo": "Cash flow",
+        "texto": "Balances and forecast of money in and out."
+      },
+      {
+        "titulo": "P&L and reports",
+        "texto": "Monthly results, COGS and expenses clearly explained."
+      }
+    ],
+    "passos": [
+      {
+        "titulo": "Assessment",
+        "texto": "We learn your operation and how finances work today."
+      },
+      {
+        "titulo": "Setup",
+        "texto": "We structure accounts, categories and routines."
+      },
+      {
+        "titulo": "Execution",
+        "texto": "We handle the day to day and present the results."
+      }
+    ]
   }
 }

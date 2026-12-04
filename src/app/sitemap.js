@@ -9,6 +9,7 @@ const ROTAS = [
   { caminho: "/produtos", prioridade: 0.9 },
   ...(VENDAS_ONLINE_ATIVAS ? [{ caminho: "/planos", prioridade: 0.9 }] : []),
   { caminho: "/avaliacao", prioridade: 0.9 },
+  { caminho: "/bpo-financeiro", prioridade: 0.9 },
   { caminho: "/cases", prioridade: 0.8 },
   { caminho: "/sobre", prioridade: 0.7 },
   { caminho: "/contato", prioridade: 0.7 },
