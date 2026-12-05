@@ -11,7 +11,7 @@ const LIMITES = { nome: 190, estabelecimento: 190, whatsapp: 25, desafio: 1900 }
 const entrada =
   "mt-1 w-full rounded-lg border border-slate-300 bg-white px-4 py-2 text-slate-900 focus:border-cyan-500 focus:outline-none focus:ring-1 focus:ring-cyan-500";
 
-export default function ContactForm() {
+export default function ContactForm({ semMoldura = false }) {
   const t = useTranslations("contato.form");
   const [aceitouPrivacidade, setAceitouPrivacidade] = useState(false);
   const [enviando, setEnviando] = useState(false);
@@ -70,7 +70,11 @@ export default function ContactForm() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="mt-3 space-y-4 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6"
+      className={
+        semMoldura
+          ? "space-y-4"
+          : "mt-3 space-y-4 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6"
+      }
     >
       <div>
         <label className="block text-sm font-medium text-slate-700" htmlFor="nome">
