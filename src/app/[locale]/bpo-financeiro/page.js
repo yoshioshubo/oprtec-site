@@ -57,7 +57,7 @@ export default async function BpoFinanceiroPage({ params }) {
     if (primeira.length > 1 && primeira === primeira.toLocaleUpperCase(locale)) return texto;
     return texto.charAt(0).toLocaleLowerCase(locale) + texto.slice(1);
   };
-  const listaIncluidos = new Intl.ListFormat(locale, { style: "long", type: "conjunction" }).format(
+  const listaIncluidos = new Intl.ListFormat(locale, { style: "narrow", type: "conjunction" }).format(
     itens.map((item) => minuscula(item.titulo))
   );
 
