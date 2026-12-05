@@ -715,6 +715,15 @@
         "titulo": "Ejecución",
         "texto": "Cuidamos el día a día y presentamos los resultados."
       }
-    ]
+    ],
+    "destaques": [
+      "Rutina financiera completa, desde el pago de la factura hasta el estado de resultados del mes.",
+      "Atención directa de quien hace el trabajo, sin intermediarios.",
+      "Mensualidad desde R$ 500, según el tamaño de la operación."
+    ],
+    "inclusoTexto": "La rutina financiera de todo el mes, organizada y ejecutada por OPRtec.",
+    "incluiResumo": "Incluye {lista}.",
+    "provaLabel": "Caso real",
+    "provaLink": "Ver todos los casos"
   }
 }

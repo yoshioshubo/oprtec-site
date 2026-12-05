@@ -715,6 +715,15 @@
         "titulo": "Execução",
         "texto": "Cuidamos do dia a dia e apresentamos os resultados."
       }
-    ]
+    ],
+    "destaques": [
+      "Rotina financeira completa, do pagamento do boleto ao DRE do mês.",
+      "Atendimento direto de quem executa o trabalho, sem intermediário.",
+      "Mensalidade a partir de R$ 500, conforme o tamanho da operação."
+    ],
+    "inclusoTexto": "A rotina financeira do mês inteiro, organizada e executada pela OPRtec.",
+    "incluiResumo": "Inclui {lista}.",
+    "provaLabel": "Case real",
+    "provaLink": "Ver todos os cases"
   }
 }

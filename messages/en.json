@@ -715,6 +715,15 @@
         "titulo": "Execution",
         "texto": "We handle the day to day and present the results."
       }
-    ]
+    ],
+    "destaques": [
+      "A complete financial routine, from paying a bill to the month's P&L.",
+      "You deal directly with the person who does the work, with no middleman.",
+      "Monthly fee starting at R$ 500, according to the size of the operation."
+    ],
+    "inclusoTexto": "A whole month of financial routine, organized and run by OPRtec.",
+    "incluiResumo": "Includes {lista}.",
+    "provaLabel": "Real case",
+    "provaLink": "See all cases"
   }
 }
