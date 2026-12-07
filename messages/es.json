@@ -722,8 +722,6 @@
       "Mensualidad desde R$ 500, según el tamaño de la operación."
     ],
     "inclusoTexto": "La rutina financiera de todo el mes, organizada y ejecutada por OPRtec.",
-    "incluiResumo": "Incluye {lista}.",
-    "provaLabel": "Caso real",
-    "provaLink": "Ver todos los casos"
+    "incluiResumo": "Incluye {lista}."
   }
 }

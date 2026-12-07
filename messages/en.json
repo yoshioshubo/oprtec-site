@@ -722,8 +722,6 @@
       "Monthly fee starting at R$ 500, according to the size of the operation."
     ],
     "inclusoTexto": "A whole month of financial routine, organized and run by OPRtec.",
-    "incluiResumo": "Includes {lista}.",
-    "provaLabel": "Real case",
-    "provaLink": "See all cases"
+    "incluiResumo": "Includes {lista}."
   }
 }
