@@ -1,12 +1,7 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { Link } from "@/i18n/navigation";
 import { linkWhatsApp } from "@/lib/contato";
 import { obterContatos } from "@/lib/siteConfig";
 import ContactForm from "../contato/ContactForm";
-
-// Case real já publicado em /cases que usou BPO financeiro — a prova desta página sai de
-// lá, não de um texto próprio, pra nunca divergir do que os Cases mostram.
-const CASE_PROVA = "hamburgueria-gruta";
 
 export async function generateMetadata({ params }) {
   const { locale } = await params;
@@ -41,14 +36,12 @@ export default async function BpoFinanceiroPage({ params }) {
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations("bpo");
-  const tc = await getTranslations("cases");
   const tw = await getTranslations("whatsapp");
   const contatos = await obterContatos();
 
   const itens = t.raw("itens");
   const passos = t.raw("passos");
   const destaques = t.raw("destaques");
-  const resultados = tc.raw(`items.${CASE_PROVA}.resultados`);
   // "Inclui contas a pagar, contas a receber e ..." — montado a partir dos próprios
   // cartões, com a conjunção do idioma, pra não repetir a lista num texto solto.
   // Sigla ("DRE", "P&L") continua maiúscula: só a inicial de título comum vira minúscula.
@@ -118,40 +111,6 @@ export default async function BpoFinanceiroPage({ params }) {
               {t("incluiResumo", { lista: listaIncluidos })}
             </p>
           </div>
-        </div>
-      </section>
-
-      {/* Prova: um case real de BPO, com os números que já estão em /cases */}
-      <section className="bg-slate-900">
-        <div className="mx-auto max-w-6xl px-6 py-10 sm:py-12">
-          <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
-            <div>
-              <p className="text-sm font-semibold uppercase tracking-widest text-cyan-300">
-                {t("provaLabel")}
-              </p>
-              <p className="mt-2 text-2xl font-bold text-white">{tc(`items.${CASE_PROVA}.cliente`)}</p>
-              <p className="mt-1 max-w-md text-sm text-slate-300">
-                {tc(`items.${CASE_PROVA}.solucao`)}
-              </p>
-            </div>
-            <ul className="flex flex-wrap gap-3">
-              {resultados.map((resultado) => (
-                <li
-                  key={resultado}
-                  className="flex max-w-xs items-start gap-2 rounded-2xl bg-white/10 px-4 py-3 text-sm font-medium text-white ring-1 ring-inset ring-white/15"
-                >
-                  <Check className="mt-0.5 h-4 w-4 shrink-0 text-cyan-300" />
-                  {resultado}
-                </li>
-              ))}
-            </ul>
-          </div>
-          <Link
-            href="/cases"
-            className="mt-6 inline-block text-sm font-semibold text-cyan-300 hover:text-white"
-          >
-            {t("provaLink")} <span aria-hidden="true">→</span>
-          </Link>
         </div>
       </section>
 
