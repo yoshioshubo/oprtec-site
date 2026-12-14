@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Raio-X da Margem</title>
+<meta name="claude:search" content="Teste gratuito de cerca de 5 minutos para donos de restaurantes, bares, cafés, pizzarias e buffets estimarem a margem do negócio. A pessoa responde 8 perguntas rápidas sobre faturamento e custos e vê na hora a margem estimada, um semáforo e onde o dinheiro está vazando. Visual escuro grafite com destaque amarelo, estilo quiz ou calculadora de lucro.">
+<meta name="description" content="Teste grátis de 5 minutos: descubra quanto sobra de verdade do que seu restaurante vende. Sem pedir o nome da empresa.">
+<meta property="og:title" content="Raio-X da Margem | Oprtec">
+<meta property="og:description" content="Teste grátis de 5 minutos: descubra quanto sobra de verdade do que seu restaurante vende.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#16171a;--pn:#212226;--pn2:#2a2c31;--ln:#393b41;--ink:#f3f2ee;--mut:#a8aab0;--y:#ffc928;--g:#36d17c;--r:#ff5b4f;--b1:#ffc928;--b2:#f08a3c;--b3:#8f7cf0;--b4:#4fb3e8;--b5:#d16ad8}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;min-height:100vh}
+main{max-width:620px;margin:0 auto;padding:20px 18px 48px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:22px}
+.logo{background:#fff;border-radius:12px;padding:8px 12px;line-height:0}
+.logo img{display:block;height:34px;width:auto}
+.tag{font-size:13px;color:var(--mut)}
+h1{font-size:clamp(34px,9vw,50px);line-height:1.04;font-weight:900;margin:0 0 14px;letter-spacing:-.02em}
+h1 span{color:var(--y)}
+h2{font-size:clamp(24px,6.4vw,32px);line-height:1.12;font-weight:800;margin:0 0 8px}
+h3{font-size:18px;margin:0 0 10px;font-weight:800}
+p{margin:0 0 14px}
+.lead{font-size:18px;color:#d9d9d4}
+.mut{color:var(--mut)}
+.sm{font-size:14px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px;padding:0;list-style:none}
+.pills li{background:var(--pn2);border:1px solid var(--ln);border-radius:99px;padding:7px 13px;font-size:14px;font-weight:600}
+.pills li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--y);margin-right:8px;vertical-align:1px}
+.card{background:var(--pn);border:1px solid var(--ln);border-radius:18px;padding:20px}
+.bar{display:flex;height:54px;border-radius:12px;overflow:hidden;margin:12px 0 10px;background:var(--pn2)}
+.bar i{display:block;height:100%;transition:width .5s}
+.leg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 14px;margin:0;padding:0;list-style:none;font-size:14px}
+.leg li{display:flex;align-items:center;gap:8px}
+.leg i{flex:none;width:12px;height:12px;border-radius:3px}
+.leg span{margin-left:auto;font-weight:700;font-variant-numeric:tabular-nums}
+button,.btn{font:inherit;cursor:pointer}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:56px;border:0;border-radius:14px;background:var(--y);color:#16171a;font-weight:800;font-size:18px;text-decoration:none;padding:12px 18px;text-align:center}
+.btn:disabled{opacity:.35;cursor:not-allowed}
+.btn.sec{background:transparent;color:var(--ink);border:1px solid var(--ln);font-weight:600;font-size:16px;min-height:48px}
+.btn.wa{background:#25d366;color:#08210f}
+:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.prog{display:flex;align-items:center;gap:12px;margin-bottom:22px}
+.prog div{flex:1;height:8px;border-radius:9px;background:var(--pn2);overflow:hidden}
+.prog div i{display:block;height:100%;background:var(--y);transition:width .3s}
+.prog span{font-size:14px;color:var(--mut);font-variant-numeric:tabular-nums}
+.back{background:none;border:0;color:var(--mut);padding:10px 0;font-size:15px;min-height:44px}
+.chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0}
+.chips.one{grid-template-columns:minmax(0,1fr)}
+.chip{min-height:52px;border-radius:12px;border:1px solid var(--ln);background:var(--pn);color:var(--ink);font-weight:600;font-size:16px;padding:10px 12px;text-align:left}
+.chip[aria-pressed=true]{border-color:var(--y);background:#3a3216;color:#fff;box-shadow:inset 0 0 0 1px var(--y)}
+.chip.unk{color:var(--mut)}
+.chip.unk[aria-pressed=true]{color:#fff}
+label.money{display:block;margin:18px 0 6px;font-weight:600;font-size:15px}
+.inp{width:100%;min-height:58px;border-radius:12px;border:1px solid var(--ln);background:#101113;color:var(--ink);font:700 22px Archivo,system-ui,sans-serif;padding:10px 14px;font-variant-numeric:tabular-nums}
+.inp::placeholder{color:#5f6167;font-weight:500}
+.hintv{min-height:22px;font-size:14px;color:var(--y);margin-top:6px}
+.or{display:flex;align-items:center;gap:10px;color:var(--mut);font-size:13px;margin-top:14px}
+.or::before,.or::after{content:"";flex:1;height:1px;background:var(--ln)}
+.check{display:flex;gap:12px;align-items:flex-start;margin:6px 0 4px;font-size:15px;cursor:pointer;min-height:44px;padding-top:6px}
+.check input{width:22px;height:22px;accent-color:var(--y);flex:none;margin:1px 0 0}
+.nav{margin-top:20px}
+.res-top{text-align:center;padding:26px 18px}
+.light{display:inline-flex;align-items:center;gap:10px;border-radius:99px;padding:8px 16px;font-weight:800;font-size:15px;margin-bottom:10px}
+.light i{width:14px;height:14px;border-radius:50%;background:currentColor;box-shadow:0 0 14px currentColor}
+.big{font-size:clamp(60px,20vw,96px);line-height:1;font-weight:900;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.leaks{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.leaks li{background:var(--pn);border:1px solid var(--ln);border-left:4px solid var(--y);border-radius:12px;padding:14px 16px}
+.leaks b{display:block;margin-bottom:4px;font-size:16px}
+.leaks p{margin:0;font-size:15px;color:#d4d4cf}
+.sec-t{margin:30px 0 12px}
+details{margin-top:24px;border-top:1px solid var(--ln);padding-top:14px}
+summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+details ul{padding-left:20px;margin:8px 0;font-size:15px;color:#d4d4cf}
+.stack{display:grid;gap:12px}
+footer{margin-top:34px;font-size:13px;color:var(--mut);border-top:1px solid var(--ln);padding-top:16px}
+[hidden]{display:none!important}
+.fade{animation:f .25s ease-out}
+@keyframes f{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.fade{animation:none}.bar i,.prog div i{transition:none}}
+@media(max-width:380px){.chips{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="logo"><img src="data:image/png;base64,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" alt="OPRtec" width="180" height="74"></div><div class="tag">BPO Financeiro para food service</div></header>
+
+<section id="intro" class="fade">
+  <h1>Raio-X da <span>Margem</span></h1>
+  <p class="lead">Descubra em 5 minutos quanto sobra de verdade de cada venda do seu restaurante, e onde o dinheiro está escapando.</p>
+  <ul class="pills"><li>Grátis</li><li>Cerca de 5 minutos</li><li>Sem nome da empresa</li><li>Resultado na hora</li></ul>
+  <div class="card">
+    <h3>Para onde vão R$ 100 que entram no caixa</h3>
+    <div class="bar" id="demoBar"></div>
+    <ul class="leg" id="demoLeg"></ul>
+    <p class="mut sm" style="margin:12px 0 0">Exemplo ilustrativo. No fim do teste você vê o do seu negócio.</p>
+  </div>
+  <div class="nav"><button class="btn" id="start" type="button">Começar o Raio-X</button></div>
+  <p class="mut sm" style="margin-top:14px">Não pedimos nome, CNPJ nem contato. As respostas ficam só neste aparelho e não são enviadas a ninguém. Números aproximados servem.</p>
+</section>
+
+<section id="quiz" hidden>
+  <div class="prog"><div><i id="pbar"></i></div><span id="pnum"></span></div>
+  <div id="qbox"></div>
+  <div class="nav stack">
+    <button class="btn" id="next" type="button" disabled>Continuar</button>
+    <button class="back" id="back" type="button">Voltar</button>
+  </div>
+</section>
+
+<section id="result" hidden></section>
+
+<footer>Oprtec · BPO Financeiro para restaurantes, bares, cafés e buffets.<br>Este teste dá uma estimativa a partir das suas respostas e não substitui uma análise contábil.</footer>
+</main>
+
+<script>
+{
+// ====== CONFIGURAÇÃO ======
+// Número de WhatsApp que recebe os contatos (55 + DDD + número, só dígitos).
+// Número do Yoshio, informado em 14/12/2026.
+const WHATSAPP = "5532991850821";
+// Faixas de referência usadas pelo teste (em % do faturamento). Ajuste se quiser.
+const REF = {cmv:[25,35], folha:[20,30], fixos:[8,15], taxas:[0,6]};
+const VERDE = 10, AMARELO = 5; // margem a partir de 10% = saudável; de 5% a 10% = atenção; abaixo de 5% = vermelho
+// ==========================
+
+const $ = s => document.querySelector(s);
+const brl = n => "R$ " + Math.round(n).toLocaleString("pt-BR");
+const pct = n => (Math.round(n*10)/10).toLocaleString("pt-BR") + "%";
+const digits = s => Number(String(s).replace(/\D/g,"")) || 0;
+
+const CORES = {cmv:"var(--b1)", folha:"var(--b2)", fixos:"var(--b3)", taxas:"var(--b4)", impostos:"var(--b5)"};
+const NOMES = {cmv:"Insumos (CMV)", folha:"Equipe", fixos:"Aluguel e fixos", taxas:"Taxas e apps", impostos:"Impostos"};
+
+const Q = [
+  {id:"tipo", kind:"choice", t:"Qual é o seu tipo de negócio?", opts:["Restaurante","Pizzaria ou hamburgueria","Bar ou choperia","Café, padaria ou confeitaria","Buffet ou eventos","Delivery ou dark kitchen","Outro"]},
+  {id:"fat", kind:"money", t:"Quanto o negócio vende por mês, em média?", h:"Some tudo que entra: salão, balcão, delivery e eventos. Pode ser aproximado.",
+    chips:[["Até R$ 30 mil",20000],["R$ 30 a 60 mil",45000],["R$ 60 a 100 mil",80000],["R$ 100 a 200 mil",150000],["R$ 200 a 400 mil",300000],["Mais de R$ 400 mil",500000]]},
+  {id:"cmv", kind:"cost", t:"Quanto vai por mês em insumos?", h:"Comida, bebida, embalagens e descartáveis. Digite o valor em reais ou escolha uma faixa em % das vendas.",
+    chips:[["Até 28%",25],["28% a 33%",30.5],["33% a 38%",35.5],["38% a 45%",41.5],["Mais de 45%",48]], dk:33},
+  {id:"folha", kind:"cost", t:"E com a equipe?", h:"Salários, encargos, benefícios, extras e freelas do mês.",
+    chips:[["Até 20%",17],["20% a 25%",22.5],["25% a 30%",27.5],["30% a 35%",32.5],["Mais de 35%",38]], dk:27, pl:true},
+  {id:"fixos", kind:"cost", t:"Aluguel e contas fixas", h:"Aluguel, condomínio, IPTU, luz, água, gás, internet, sistema e contador.",
+    chips:[["Até 10%",8],["10% a 15%",12.5],["15% a 20%",17.5],["20% a 25%",22.5],["Mais de 25%",28]], dk:15},
+  {id:"taxas", kind:"cost", t:"Taxas de maquininha e apps de delivery", h:"Some o que fica com a maquininha, a antecipação de recebíveis e a comissão dos apps no mês.",
+    chips:[["Até 3%",2.5],["3% a 6%",4.5],["6% a 10%",8],["10% a 15%",12.5],["Mais de 15%",17]], dk:6},
+  {id:"impostos", kind:"cost", t:"Quanto vai em impostos por mês?", h:"O DAS do Simples ou as guias de impostos sobre as vendas.",
+    chips:[["Até 6%",5],["6% a 9%",7.5],["9% a 12%",10.5],["12% a 16%",14],["Mais de 16%",18]], dk:8},
+  {id:"ctrl", kind:"choice", t:"Hoje você sabe dizer quanto sobrou no mês passado?", opts:["Sim, com o número exato","Mais ou menos","Não sei dizer"]}
+];
+
+let ans = {}, step = 0;
+
+// Exemplo da abertura
+function drawBar(bar, leg, parts){
+  const tot = Math.max(100, parts.reduce((a,p)=>a+Math.max(0,p.v),0));
+  bar.innerHTML = parts.filter(p=>p.v>0).map(p=>`<i style="width:${p.v/tot*100}%;background:${p.c}" title="${p.n}"></i>`).join("");
+  leg.innerHTML = parts.map(p=>`<li><i style="background:${p.c}"></i>${p.n}<span>${p.label}</span></li>`).join("");
+}
+const demo = [["cmv",34],["folha",28],["fixos",14],["taxas",7],["impostos",8]].map(([k,v])=>({n:NOMES[k],v,c:CORES[k],label:brl(v)}));
+demo.push({n:"Sobra",v:9,c:"var(--g)",label:brl(9)});
+drawBar($("#demoBar"), $("#demoLeg"), demo);
+
+function show(id){ for(const s of ["intro","quiz","result"]) $("#"+s).hidden = s!==id; window.scrollTo(0,0); }
+
+function answered(q){
+  const a = ans[q.id];
+  if(!a) return false;
+  if(q.kind==="choice") return true;
+  if(q.kind==="money") return a.rs>0;
+  return a.rs>0 || a.pct!=null || a.unk;
+}
+
+function render(){
+  const q = Q[step];
+  $("#pbar").style.width = (step/Q.length*100)+"%";
+  $("#pnum").textContent = `${step+1} de ${Q.length}`;
+  const a = ans[q.id] || {};
+  let h = `<div class="fade"><h2>${q.t}</h2>${q.h?`<p class="mut">${q.h}</p>`:""}`;
+  if(q.kind==="choice"){
+    h += `<div class="chips one">` + q.opts.map((o,i)=>`<button type="button" class="chip" data-o="${i}" aria-pressed="${a.o===i}">${o}</button>`).join("") + `</div>`;
+  } else {
+    const val = a.typed ? a.rs.toLocaleString("pt-BR") : "";
+    h += `<label class="money" for="rs">${q.kind==="money"?"Valor mensal":"Valor em reais por mês"}</label>
+      <input class="inp" id="rs" inputmode="numeric" autocomplete="off" placeholder="R$ 0" value="${val?"R$ "+val:""}">
+      <div class="hintv" id="hv"></div>
+      <div class="or">ou escolha ${q.kind==="money"?"uma faixa":"uma faixa em % das vendas"}</div>
+      <div class="chips">` + q.chips.map((c,i)=>`<button type="button" class="chip" data-c="${i}" aria-pressed="${!a.typed && a.ci===i}">${c[0]}</button>`).join("")
+      + (q.kind==="cost"?`<button type="button" class="chip unk" data-u="1" aria-pressed="${!!a.unk}">Não sei</button>`:"") + `</div>`;
+    if(q.pl) h += `<label class="check"><input type="checkbox" id="pl" ${ans.pl?"checked":""}> O meu salário (pró-labore) já está nesse valor</label>`;
+  }
+  $("#qbox").innerHTML = h + `</div>`;
+  $("#back").textContent = step===0 ? "Voltar ao início" : "Voltar";
+  update();
+  bind(q);
+}
+
+function update(){
+  const q = Q[step], a = ans[q.id];
+  $("#next").disabled = !answered(q);
+  $("#next").textContent = step===Q.length-1 ? "Ver meu resultado" : "Continuar";
+  const hv = $("#hv");
+  if(hv){
+    let t = "";
+    if(q.kind==="cost" && a){
+      const f = ans.fat?.rs || 0;
+      if(a.typed && a.rs>0 && f>0) t = `Isso é ${pct(a.rs/f*100)} das suas vendas.`;
+      if(a.unk) t = "Sem problema. Vamos usar um valor médio de referência.";
+    }
+    hv.textContent = t;
+  }
+}
+
+function bind(q){
+  const box = $("#qbox");
+  box.querySelectorAll(".chip").forEach(b => b.onclick = () => {
+    if(q.kind==="choice"){ ans[q.id] = {o:+b.dataset.o, txt:q.opts[+b.dataset.o]}; }
+    else if(b.dataset.u){ ans[q.id] = {unk:true}; }
+    else {
+      const c = q.chips[+b.dataset.c];
+      ans[q.id] = q.kind==="money" ? {rs:c[1], ci:+b.dataset.c} : {pct:c[1], ci:+b.dataset.c};
+      const i = $("#rs"); if(i) i.value = "";
+    }
+    box.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x===b));
+    update();
+    if(q.kind==="choice") setTimeout(next, 220);
+  });
+  const i = $("#rs");
+  if(i) i.oninput = () => {
+    const n = digits(i.value);
+    i.value = n ? "R$ " + n.toLocaleString("pt-BR") : "";
+    if(n){ ans[q.id] = {rs:n, typed:true}; box.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed","false")); }
+    else if(ans[q.id]?.typed) delete ans[q.id];
+    update();
+  };
+  const pl = $("#pl");
+  if(pl) pl.onchange = () => { ans.pl = pl.checked; };
+}
+
+function next(){
+  if(!answered(Q[step])) return;
+  if(step < Q.length-1){ step++; render(); window.scrollTo(0,0); }
+  else result();
+}
+
+function calc(){
+  const F = ans.fat.rs;
+  const out = {F, unk:0, parts:{}};
+  for(const k of ["cmv","folha","fixos","taxas","impostos"]){
+    const q = Q.find(x=>x.id===k), a = ans[k];
+    let p;
+    if(a.unk){ p = q.dk; out.unk++; }
+    else if(a.rs>0) p = a.rs/F*100;
+    else p = a.pct;
+    out.parts[k] = p;
+  }
+  const custos = Object.values(out.parts).reduce((a,b)=>a+b,0);
+  out.m = 100 - custos;
+  out.sobra = F*out.m/100;
+  return out;
+}
+
+function leaks(r){
+  const L = [], p = r.parts, F = r.F;
+  const over = (k) => ans[k].unk ? 0 : Math.max(0, p[k]-REF[k][1]);
+  const add = (k, titulo, txt) => { const o = over(k); if(o>0) L.push({w:o*F/100, b:titulo, t:txt(o)}); };
+  add("cmv", "Insumos pesando demais", o => `Seus insumos estão em ${pct(p.cmv)} das vendas, acima da faixa de referência de ${REF.cmv[0]}% a ${REF.cmv[1]}%. Isso costuma vir de ficha técnica desatualizada, desperdício ou preço de venda que não acompanhou os fornecedores. A diferença dá cerca de ${brl(o*F/100)} por mês.`);
+  add("folha", "Equipe acima do que as vendas sustentam", o => `A equipe custa ${pct(p.folha)} das vendas, acima da referência de até ${REF.folha[1]}%. Vale olhar escala, horas extras e freelas em relação ao movimento de cada dia. A diferença dá cerca de ${brl(o*F/100)} por mês.`);
+  add("fixos", "Estrutura cara para o faturamento", o => `Aluguel e contas fixas levam ${pct(p.fixos)} das vendas, acima da referência de até ${REF.fixos[1]}%. Ou dá para renegociar, ou o negócio precisa vender mais para essa estrutura. A diferença dá cerca de ${brl(o*F/100)} por mês.`);
+  add("taxas", "Taxas comendo a venda", o => `Maquininha, antecipação e apps levam ${pct(p.taxas)} das vendas, acima da referência de até ${REF.taxas[1]}%. Renegociar taxas, evitar antecipar recebíveis e rever o peso dos apps costuma trazer dinheiro de volta. A diferença dá cerca de ${brl(o*F/100)} por mês.`);
+  L.sort((a,b)=>b.w-a.w);
+  L.splice(2); // no máximo 2 vazamentos de custo, para sobrar espaço para controle e dados
+  if(!ans.impostos.unk && p.impostos>12) L.push({b:"Impostos altos", t:`Os impostos estão em ${pct(p.impostos)} das vendas. Vale conferir com o seu contador se o regime tributário ainda é o mais vantajoso, principalmente com a reforma tributária chegando.`});
+  if(ans.ctrl.o>0) L.push({b:"Falta o número do mês fechado", t:`Você ${ans.ctrl.o===1?"sabe só mais ou menos":"não sabe dizer"} quanto sobrou no mês passado. Sem um fechamento mensal, os vazamentos ficam invisíveis até faltar dinheiro no caixa.`});
+  if(r.unk>=2) L.push({b:"Números no escuro", t:`Você marcou "não sei" em ${r.unk} perguntas, então usamos valores médios. O resultado real pode ser bem diferente, para melhor ou para pior.`});
+  if(!ans.pl && r.m>0) L.push({b:"O seu salário ainda não entrou na conta", t:`A sobra de ${brl(r.sobra)} por mês ainda precisa pagar você. Se ela é o seu salário, o negócio em si pode estar dando bem menos lucro do que parece.`});
+  if(!L.length) L.push({b:"Custos dentro das faixas de referência", t:"Pelas suas respostas, os custos estão em linha. O próximo passo é manter isso mês a mês, com fechamento e indicadores, para pegar qualquer desvio cedo."});
+  return L.slice(0,3);
+}
+
+function result(){
+  const r = calc();
+  const nivel = r.m>=VERDE ? ["Saudável","var(--g)","#12301f"] : r.m>=AMARELO ? ["Atenção","var(--y)","#3a3216"] : ["Sinal vermelho","var(--r)","#3a1715"];
+  const frase = r.m>=VERDE ? "Sua margem estimada está numa faixa saudável. Agora é proteger esse resultado." :
+    r.m>=AMARELO ? "Sua margem estimada está apertada. Um mês ruim e o caixa sente." :
+    r.m>=0 ? "Sua margem estimada está muito baixa. O negócio vende, mas quase nada fica." :
+    "Pelas suas respostas, os custos passam do faturamento. O negócio pode estar no prejuízo.";
+  const parts = ["cmv","folha","fixos","taxas","impostos"].map(k=>({n:NOMES[k],v:r.parts[k],c:CORES[k],label:brl(r.parts[k])}));
+  parts.push({n:r.m>=0?"Sobra":"Falta",v:Math.max(0,r.m),c:r.m>=0?"var(--g)":"var(--r)",label:brl(Math.abs(r.m))});
+  const L = leaks(r);
+  const tipo = ans.tipo.txt.toLowerCase();
+  const msg = `Olá! Fiz o Raio-X da Margem (${tipo}). Deu ${nivel[0].toLowerCase()}, com margem estimada de ${pct(r.m)}. Quero o diagnóstico completo.`;
+  const wa = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
+  $("#result").innerHTML = `<div class="fade">
+    <div class="card res-top">
+      <div class="light" style="color:${nivel[1]};background:${nivel[2]}"><i></i>${nivel[0]}</div>
+      <div class="mut sm">Margem estimada</div>
+      <div class="big" style="color:${nivel[1]}">${pct(r.m)}</div>
+      <p style="margin:10px 0 4px;font-size:17px">${r.m>=0?`Sobra estimada de <b>${brl(r.sobra)}</b> por mês`:`Falta estimada de <b>${brl(-r.sobra)}</b> por mês`}</p>
+      <p class="mut sm" style="margin:0">${frase}</p>
+    </div>
+    <div class="card" style="margin-top:14px">
+      <h3>Para onde vão R$ 100 que entram no seu caixa</h3>
+      <div class="bar" id="rBar"></div>
+      <ul class="leg" id="rLeg"></ul>
+    </div>
+    <h3 class="sec-t">Onde o dinheiro está escapando</h3>
+    <ul class="leaks">${L.map(x=>`<li><b>${x.b}</b><p>${x.t}</p></li>`).join("")}</ul>
+    <div class="card" style="margin-top:26px">
+      <h3>Quer o raio-x completo, com os números reais?</h3>
+      <p class="mut" style="font-size:15px">No diagnóstico completo, a Oprtec olha os números reais do seu negócio, com sigilo, e mostra o que fazer primeiro para a margem subir.</p>
+      <a class="btn wa" href="${wa}" target="_blank" rel="noopener">Quero o diagnóstico completo</a>
+      <p class="mut sm" style="margin:10px 0 0">Abre o WhatsApp com uma mensagem pronta. Você vê e pode mudar o texto antes de enviar.</p>
+    </div>
+    <details>
+      <summary>Como o cálculo é feito</summary>
+      <p class="sm mut">Margem estimada = vendas menos insumos, equipe, aluguel e fixos, taxas e impostos, dividido pelas vendas. Não entram parcelas de empréstimos, investimentos nem retiradas fora da folha. Faixas de referência usadas pelo teste, que variam conforme o tipo de negócio:</p>
+      <ul>
+        <li>Insumos (CMV): ${REF.cmv[0]}% a ${REF.cmv[1]}% das vendas</li>
+        <li>Equipe: ${REF.folha[0]}% a ${REF.folha[1]}%</li>
+        <li>Aluguel e fixos: até ${REF.fixos[1]}%</li>
+        <li>Taxas e apps: até ${REF.taxas[1]}%</li>
+        <li>Semáforo: a partir de ${VERDE}% saudável, de ${AMARELO}% a ${VERDE}% atenção, abaixo de ${AMARELO}% sinal vermelho</li>
+      </ul>
+      <p class="sm mut">É uma estimativa a partir de números aproximados e não substitui um fechamento contábil.</p>
+    </details>
+    <div class="nav"><button class="btn sec" id="redo" type="button">Refazer o teste</button></div>
+  </div>`;
+  drawBar($("#rBar"), $("#rLeg"), parts);
+  $("#redo").onclick = () => { ans = {}; step = 0; show("intro"); };
+  show("result");
+}
+
+$("#start").onclick = () => { step = 0; show("quiz"); render(); };
+$("#next").onclick = next;
+$("#back").onclick = () => { if(step===0) show("intro"); else { step--; render(); } };
+document.addEventListener("keydown", e => { if(e.key==="Enter" && !$("#quiz").hidden && e.target.tagName!=="BUTTON") next(); });
+}
+</script>
+</body>
+</html>
