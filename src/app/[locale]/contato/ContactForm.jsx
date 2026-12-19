@@ -11,7 +11,8 @@ const LIMITES = { nome: 190, estabelecimento: 190, whatsapp: 25, desafio: 1900 }
 const entrada =
   "mt-1 w-full rounded-lg border border-slate-300 bg-white px-4 py-2 text-slate-900 focus:border-cyan-500 focus:outline-none focus:ring-1 focus:ring-cyan-500";
 
-export default function ContactForm({ semMoldura = false }) {
+// origem: de qual página o pedido saiu ("contato" ou "bpo"), gravada junto do lead.
+export default function ContactForm({ semMoldura = false, origem = "contato" }) {
   const t = useTranslations("contato.form");
   const [aceitouPrivacidade, setAceitouPrivacidade] = useState(false);
   const [enviando, setEnviando] = useState(false);
@@ -44,6 +45,7 @@ export default function ContactForm({ semMoldura = false }) {
           whatsapp: texto("whatsapp"),
           desafio: texto("desafio"),
           site: texto("site"),
+          origem,
           aceitouPrivacidade: true,
         }),
       });

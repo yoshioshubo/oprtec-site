@@ -198,7 +198,7 @@ export default async function BpoFinanceiroPage({ params }) {
             </div>
 
             <div className="p-6 sm:p-10">
-              <ContactForm semMoldura />
+              <ContactForm semMoldura origem="bpo" />
             </div>
           </div>
         </div>

@@ -1,8 +1,15 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
+    // Lead do formulario de contato e do pedido de proposta do BPO (rota /api/lead).
+    // origem/aceitouPrivacidade/versaoPolitica sao a prova do consentimento (LGPD) e
+    // de qual pagina veio o pedido. Ficam opcionais so para nao recusar lead enquanto o
+    // site novo ainda esta subindo no Railway; o codigo sempre envia os tres.
     match /leads/{leadId} {
-      allow create: if request.resource.data.keys().hasOnly(['nome','estabelecimento','whatsapp','desafio','status','criadoEm'])
+      allow create: if request.resource.data.keys().hasOnly(['nome','estabelecimento','whatsapp','desafio','origem','aceitouPrivacidade','versaoPolitica','status','criadoEm'])
+        && (!('origem' in request.resource.data) || request.resource.data.origem in ['contato','bpo'])
+        && (!('aceitouPrivacidade' in request.resource.data) || request.resource.data.aceitouPrivacidade == true)
+        && (!('versaoPolitica' in request.resource.data) || (request.resource.data.versaoPolitica is string && request.resource.data.versaoPolitica.size() <= 20))
         && request.resource.data.nome is string && request.resource.data.nome.size() < 200
         && request.resource.data.estabelecimento is string && request.resource.data.estabelecimento.size() < 200
         && request.resource.data.whatsapp is string && request.resource.data.whatsapp.size() < 30

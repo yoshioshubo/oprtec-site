@@ -42,6 +42,9 @@ export default async function PrivacidadePage({ params }) {
             <li>
               <strong>{t("s2Item3Label")}</strong> {t("s2Item3Texto")}
             </li>
+            <li>
+              <strong>{t("s2Item4Label")}</strong> {t("s2Item4Texto")}
+            </li>
           </ul>
         </section>
 
@@ -63,6 +66,16 @@ export default async function PrivacidadePage({ params }) {
         <section>
           <h2 className="text-lg font-semibold text-slate-900">{t("s6Titulo")}</h2>
           <p className="mt-2 leading-relaxed">{t("s6Texto")}</p>
+        </section>
+
+        <section>
+          <h2 className="text-lg font-semibold text-slate-900">{t("sBpoTitulo")}</h2>
+          <p className="mt-2 leading-relaxed">{t.rich("sBpoTexto", strongTag)}</p>
+        </section>
+
+        <section>
+          <h2 className="text-lg font-semibold text-slate-900">{t("sSegurancaTitulo")}</h2>
+          <p className="mt-2 leading-relaxed">{t("sSegurancaTexto")}</p>
         </section>
 
         <section>
