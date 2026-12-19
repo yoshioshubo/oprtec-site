@@ -7,6 +7,7 @@ import { whatsappParaEnvio } from "@/lib/contato";
 import { obterContatos } from "@/lib/siteConfig";
 import { enviarEmail, enviarWhatsApp } from "@/lib/notificacoes";
 import { emailConfirmacao, whatsappAvisoOprtec, whatsappConfirmacao } from "@/lib/mensagensAgenda";
+import { VERSAO_POLITICA } from "@/lib/documentosLegais";
 
 // Limites um pouco abaixo dos das regras do Firestore (200/200/30/150).
 const LIMITES = { empresa: 190, nome: 190, whatsapp: 25, email: 150 };
@@ -17,9 +18,6 @@ const TITULOS = {
   en: "OPRtec free assessment",
   es: "Evaluación gratuita OPRtec",
 };
-
-// Versão da Política de Privacidade aceita no agendamento — muda junto com o texto dela.
-const VERSAO_POLITICA = "2026-09-21.2";
 
 const LIMITE_ENVIOS = 3;
 

@@ -1,9 +1,7 @@
 import { NextResponse } from "next/server";
 import { obterIpCliente, verificarLimite } from "@/lib/rateLimit";
 import { criarDocumento } from "@/lib/firestoreRest";
-
-// Limites um pouco abaixo dos das regras do Firestore (200/200/30/2000).
-const LIMITES = { nome: 190, estabelecimento: 190, whatsapp: 25, desafio: 1900 };
+import { montarLead } from "@/lib/lead";
 
 const LIMITE_ENVIOS = 3;
 
@@ -29,25 +27,13 @@ export async function POST(request) {
     return NextResponse.json({ ok: true });
   }
 
-  const campos = {};
-  for (const [campo, maximo] of Object.entries(LIMITES)) {
-    const valor = String(body[campo] ?? "").trim();
-    if (!valor) {
-      return NextResponse.json({ error: "campos-obrigatorios" }, { status: 400 });
-    }
-    campos[campo] = valor.slice(0, maximo);
-  }
-
-  if (body.aceitouPrivacidade !== true) {
-    return NextResponse.json({ error: "aceite-obrigatorio" }, { status: 400 });
+  const { erro: recusa, lead } = montarLead(body);
+  if (recusa) {
+    return NextResponse.json({ error: recusa }, { status: 400 });
   }
 
   try {
-    await criarDocumento("leads", {
-      ...campos,
-      status: "novo",
-      criadoEm: new Date(),
-    });
+    await criarDocumento("leads", lead);
   } catch (erro) {
     console.error("Falha ao gravar lead:", erro);
     return NextResponse.json({ error: "falha-ao-gravar" }, { status: 502 });
