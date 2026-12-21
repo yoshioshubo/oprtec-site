@@ -670,7 +670,7 @@
   },
   "bpo": {
     "metaTitle": "BPO Financeiro",
-    "metaDescricao": "O financeiro do seu negócio de alimentação cuidado pela OPRtec, a partir de R$ 500 por mês.",
+    "metaDescricao": "O financeiro do seu negócio de alimentação cuidado pela OPRtec, a partir de R$ 900 por mês.",
     "badge": "BPO Financeiro",
     "titulo": "Seu financeiro em ordem, você focado no negócio",
     "subtitulo": "A OPRtec assume a rotina financeira do seu negócio de alimentação, com atendimento direto de quem executa o trabalho.",
@@ -725,7 +725,7 @@
     "destaques": [
       "Rotina financeira completa, do pagamento do boleto ao DRE do mês.",
       "Atendimento direto de quem executa o trabalho, sem intermediário.",
-      "Mensalidade a partir de R$ 500, conforme o tamanho da operação."
+      "Mensalidade a partir de R$ 900, conforme o tamanho da operação."
     ],
     "inclusoTexto": "A rotina financeira do mês inteiro, organizada e executada pela OPRtec.",
     "incluiResumo": "Inclui {lista}."
