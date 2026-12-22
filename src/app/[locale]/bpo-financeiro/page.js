@@ -87,7 +87,7 @@ export default async function BpoFinanceiroPage({ params }) {
               {t("aPartir")}
             </p>
             <p className="mt-2 flex flex-wrap items-baseline gap-2">
-              <span className="text-5xl font-bold tracking-tight text-slate-900">R$ 500</span>
+              <span className="text-5xl font-bold tracking-tight text-slate-900">R$ 900</span>
               <span className="text-lg text-slate-600">{t("porMes")}</span>
             </p>
             <p className="mt-3 text-sm text-slate-500">{t("notaPreco")}</p>
@@ -198,7 +198,7 @@ export default async function BpoFinanceiroPage({ params }) {
             </div>
 
             <div className="p-6 sm:p-10">
-              <ContactForm semMoldura />
+              <ContactForm semMoldura origem="bpo" />
             </div>
           </div>
         </div>
